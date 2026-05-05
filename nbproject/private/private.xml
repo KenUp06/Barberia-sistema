@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/USUARIO/Documents/NetBeansProjects/BarberiaSistema/src/com/barberia/controlador/GestionBarberia.java</file>
+            <file>file:/C:/Users/USUARIO/Documents/NetBeansProjects/BarberiaSistema/src/com/barberia/modelo/Cliente.java</file>
+            <file>file:/C:/Users/USUARIO/Documents/NetBeansProjects/BarberiaSistema/src/com/barberia/modelo/Usuario.java</file>
+            <file>file:/C:/Users/USUARIO/Documents/NetBeansProjects/BarberiaSistema/src/com/barberia/modelo/Servicio.java</file>
+            <file>file:/C:/Users/USUARIO/Documents/NetBeansProjects/BarberiaSistema/src/com/barberia/modelo/Cita.java</file>
+            <file>file:/C:/Users/USUARIO/Documents/NetBeansProjects/BarberiaSistema/src/com/barberia/dao/ConexionBD.java</file>
+            <file>file:/C:/Users/USUARIO/Documents/NetBeansProjects/BarberiaSistema/src/com/barberia/dao/ClienteDAO.java</file>
+            <file>file:/C:/Users/USUARIO/Documents/NetBeansProjects/BarberiaSistema/src/com/barberia/dao/UsuarioDAO.java</file>
+            <file>file:/C:/Users/USUARIO/Documents/NetBeansProjects/BarberiaSistema/src/com/barberia/dao/ServicioDAO.java</file>
+            <file>file:/C:/Users/USUARIO/Documents/NetBeansProjects/BarberiaSistema/src/com/barberia/dao/CitaDAO.java</file>
+        </group>
+    </open-files>
+</project-private>
